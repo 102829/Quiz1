@@ -1,5 +1,6 @@
  Carrera: Lic. Ingeniería en informática 
 Provincia: Coclé
 Distrito: Penonomé
+Barrio: La Arenilla
 
 
